@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEMOxNexplay — เติม Robux ไว ปลอดภัย เปิดทุกวัน 10.00–00.00 น.</title>
+<meta name="description" content="ร้านเติม Robux NEMOxNexplay เติมด้วยไอดี/รหัส และ Robux Plus ราคาถูก ส่งไว เปิดทุกวัน 10.00–00.00 น.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Sarabun:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+</head>
+<body>
+
+<!-- ===== ไอคอนสินค้า/แอปแชท (เหรียญ Robux, โลโก้แอป FB/LINE/Discord/IG, ปุ่มเพลง) — ไอคอนข้อมูลอื่น ๆ ใช้ emoji แทน ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="robuxSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#d9e0ea"/><stop offset=".66" stop-color="#98a6ba"/><stop offset="1" stop-color="#e8eef5"/>
+    </linearGradient>
+    <linearGradient id="robuxPlusGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0abfc"/><stop offset=".45" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="appFbGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7fff"/><stop offset="1" stop-color="#0a5bd7"/></linearGradient>
+    <linearGradient id="appLineGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bd46b"/><stop offset="1" stop-color="#05a648"/></linearGradient>
+    <linearGradient id="appDcGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7289da"/><stop offset="1" stop-color="#5865F2"/></linearGradient>
+    <linearGradient id="appIgGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient>
+    <linearGradient id="robuxHole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454e61"/><stop offset="1" stop-color="#141922"/>
+    </linearGradient>
+    <!-- ไอคอน Robux จริง: สี่เหลี่ยมเงินเอียง มีรูสี่เหลี่ยมตรงกลาง -->
+    <symbol id="i-coin" viewBox="0 0 64 64">
+      <g transform="rotate(11 32 32)">
+        <rect x="12" y="12" width="40" height="40" rx="8" fill="url(#robuxSilver)" stroke="#8b98ab" stroke-width="1.6"/>
+        <rect x="15.5" y="15.5" width="33" height="33" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.4"/>
+        <rect x="25" y="25" width="14" height="14" rx="2.5" fill="url(#robuxHole)" stroke="#6b778c" stroke-width="1"/>
+        <path d="M18 22q10-6 22-3" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <!-- ไอคอน Robux Plus: สี่เหลี่ยมม่วงทอง + ป้ายเครื่องหมายบวก -->
+    <symbol id="i-robux-plus" viewBox="0 0 64 64">
+      <g transform="rotate(11 32 32)">
+        <rect x="11" y="11" width="40" height="40" rx="8" fill="url(#robuxPlusGrad)" stroke="#d8b4fe" stroke-width="1.6"/>
+        <rect x="14.5" y="14.5" width="33" height="33" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.4"/>
+        <rect x="24.5" y="24.5" width="13" height="13" rx="2.5" fill="url(#robuxHole)" stroke="#e9d5ff" stroke-width="1"/>
+        <path d="M17 21q10-6 21-3" stroke="#ffffff" stroke-opacity=".65" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      </g>
+      <circle cx="47" cy="47" r="12.5" fill="#facc15" stroke="#fff7ed" stroke-width="2.6"/>
+      <path d="M41.5 47h11M47 41.5v11" stroke="#581c87" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-app-fb" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="url(#appFbGrad)"/><g transform="translate(14 9) scale(1.9)"><path d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z" fill="#fff"/></g></symbol>
+    <symbol id="i-app-line" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="url(#appLineGrad)"/><g transform="translate(8 10) scale(2)"><path d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.4 7.3 8 8 .3.1.8.2.9.6.1.3.1.8 0 1.1l-.1 1.6c0 .5.3.6.6.4l10-7.5c1.9-1.5 1.6-4.2 1.6-4.2C22 6.6 17.5 3 12 3z" fill="#fff"/></g><g fill="#05a648"><rect x="22" y="27" width="3.2" height="10" rx="1.2"/><rect x="28" y="27" width="3.2" height="10" rx="1.2"/><rect x="34.8" y="27" width="5.2" height="10" rx="1.2"/><rect x="42.2" y="27" width="2.2" height="10" rx="1.1"/></g></symbol>
+    <symbol id="i-app-discord" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="url(#appDcGrad)"/><g transform="translate(11 13) scale(2)"><path d="M18.6 5.3A16 16 0 0014.7 4l-.2.4a13 13 0 011.8.9 15 15 0 00-8.6 0A13 13 0 019.5 4.4L9.3 4a16 16 0 00-3.9 1.3C3 9 2.3 12.4 2.6 15.8a16 16 0 004.9 2.5l.4-.6a10 10 0 01-1-.5l.3-.2a11 11 0 007.6 0l.3.2-1 .5.4.6a16 16 0 004.9-2.5c.4-3.7-.6-7-3.8-10.5zM8.7 14.8c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8c0 1-.7 1.8-1.6 1.8zm6.6 0c-.9 0-1.6-.8-1.6-1.8s.7-1.8 1.6-1.8 1.6.8 1.6 1.8c0 1-.7 1.8-1.6 1.8z" fill="#fff"/></g></symbol>
+    <symbol id="i-app-ig" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="url(#appIgGrad)"/><rect x="15" y="15" width="34" height="34" rx="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="32" cy="32" r="8.5" fill="none" stroke="#fff" stroke-width="4"/><circle cx="44.5" cy="19.5" r="3" fill="#fff"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 5l9 7-9 7zM16 5h3v14h-3z" fill="currentColor"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/></g><g fill="currentColor"><circle cx="4.5" cy="6" r="1.5"/><circle cx="4.5" cy="12" r="1.5"/><circle cx="4.5" cy="18" r="1.5"/></g></symbol>
+  </defs>
+</svg>
+
+
+<!-- Header -->
+<canvas id="emberCanvas" aria-hidden="true"></canvas>
+<div id="pageWipe" aria-hidden="true"></div>
+<div id="entrySplash" role="dialog" aria-label="ภาพโกคูบลูและเบจิต้าบูลต้อนรับเข้าสู่ร้าน">
+  <div class="entry-inner">
+    <img src="assets/goku-vegeta.jpg" alt="โกคูบลูและเบจิต้าบูลจาก Dragon Ball พุ่งเข้าหากันพร้อมพลังสีแดงและน้ำเงิน">
+    <h2>ยินดีต้อนรับสู่ <span>NEMOxNexplay</span></h2>
+    <p>ร้านเติม Robux สไตล์อนิเมะ เปิดทุกวัน 10.00–00.00 น.</p>
+    <div class="entry-skip">แตะที่ใดก็ได้เพื่อข้าม</div>
+  </div>
+</div>
+<noscript><style>#entrySplash{display:none}</style></noscript>
+
+<header id="siteHeader">
+  <a class="brand" href="#top">
+    <img class="brand-logo" src="assets/logo.png" alt="โลโก้ NEKOJOM NEXPLAY — ร้านเติม Robux NEMOxNexplay">
+  </a>
+  <nav class="main-nav">
+    <a href="#shop">หน้าร้าน</a><a href="#nxptoken">NXPTOKEN</a><a href="#toycode">Toy Code</a><a href="#how">วิธีเติม</a><a href="#faq">คำถามที่พบบ่อย</a><a href="#contact">ติดต่อแชท</a>
+  </nav>
+  <div class="header-actions">
+        <button class="icon-btn music-toggle" id="headerMusicBtn" type="button" aria-label="เปิดหรือปิดเพลง"><svg class="ic" id="headerMusicIcon"><use href="#i-play"/></svg></button>
+        <button class="icon-btn cart-head-btn" id="cartHeadBtn" type="button" aria-label="ตะกร้ารวมแพ็ค"><svg><use href="#i-coin"/></svg><span class="cart-count" id="cartHeadCount">0</span></button>
+      </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    
+                        
+    <p class="eyebrow"><span class="emj">⚡</span> ร้านเติม Robux สไตล์อนิเมะ เปิดทุกวัน 10.00–00.00 น. <span class="emj">⚡</span></p>
+    <h1 class="hero-title">NEMO<span>x</span>NEXPLAY</h1>
+    <p class="hero-sub">เติม <strong>ROBUX</strong> ไว ราคาดี เลือกแพ็กเกจแล้วกดแชทเพจได้ทันที<br>มีทั้งแบบเติมด้วยไอดี / รหัส และ Robux Plus สำหรับซื้อไอเทม</p>
+
+    <figure class="banner-frame" id="bannerFrame">
+      <img src="assets/banner.png" alt="แบนเนอร์อนิเมะ NEMOxNexplay — ตัวละครผมดำตาเหลืองถือหูฟังพร้อมแมวดำ พลังสายฟ้าสีม่วง">
+      <figcaption class="banner-tag"><span class="emj">🐾</span> Nekojom x Nexplay Edition</figcaption>
+          </figure>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg" href="#shop"><svg class="ic"><use href="#i-coin"/></svg> เลือกแพ็กเกจเติมเลย</a>
+      <button class="btn btn-outline btn-lg" data-open-how type="button">ดูวิธีเติม <b>→</b></button>
+    </div>
+
+    <div class="trust-row">
+      <div class="trust-card"><span class="emj">🚀</span><span><b>ส่งไว</b><small>แอดมินดูแลทันที</small></span></div>
+      <div class="trust-card"><span class="emj">🛡️</span><span><b>ปลอดภัย</b><small>เติมผ่านช่องทางร้านเท่านั้น</small></span></div>
+      <div class="trust-card"><span class="emj">🕙</span><span><b>เปิด 10.00–00.00 น.</b><small>ทุกวันตามเวลาเปิดร้าน</small></span></div>
+      <div class="trust-card"><span class="emj">💸</span><span><b>ราคาคุ้ม</b><small>ยิ่งเติมเยอะยิ่งคุ้มต่อ R</small></span></div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section" id="shop">
+    <div class="section-head">
+      
+      <div>
+        <h2><span class="emj">🛒</span> หน้าร้าน <span>NEMOxNexplay</span></h2>
+        <p>ดูแพ็กเกจ กดเลือก แล้วเด้งไปแชทเพจเพื่อสั่งซื้อ — ระบบจะคัดลอกสรุปออเดอร์ให้อัตโนมัติ</p>
+      </div>
+      
+    </div>
+
+    <div class="shop-toolbar">
+      <div class="tabs" role="tablist" aria-label="ประเภท Robux">
+        <button class="tab active" data-tab="normal" type="button" role="tab"><svg class="ic"><use href="#i-coin"/></svg> Robux ธรรมดา <small>เติมด้วยไอดี / รหัส</small></button>
+        <button class="tab" data-tab="plus" type="button" role="tab"><svg class="ic"><use href="#i-robux-plus"/></svg> Robux Plus <small>ใช้ซื้อไอเทมเท่านั้น</small></button>
+      </div>
+      <div class="toolbar-right">
+        <label class="sort-wrap">เรียงลำดับ
+          <select id="sortSelect">
+            <option value="recommend">แนะนำ</option>
+            <option value="cheap">ราคาต่ำ → สูง</option>
+            <option value="robux-desc">Robux มาก → น้อย</option>
+            <option value="value">คุ้มที่สุด (ต่อ Robux)</option>
+          </select>
+        </label>
+        <div class="view-toggle" aria-label="สลับมุมมอง">
+          <button class="view-btn active" data-view="cards" type="button">การ์ด</button>
+          <button class="view-btn" data-view="table" type="button">ตารางราคา</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="shop-note" id="tabNote"><span class="emj" id="tabNoteEmj">🔒</span> แบบธรรมดา: แอดมินจะแนะนำขั้นตอนเติมด้วยไอดี / รหัสอย่างปลอดภัย — ไม่ต้องส่งรหัสผ่านในที่สาธารณะ</p>
+
+    <p class="combine-hint"><span class="emj">🧺</span><span><b>รวมหลายแพ็คได้:</b> กดปุ่ม <b>+ รวมแพ็ค</b> ที่การ์ดสินค้า เว็บจะรวมยอด Robux และคิดเงินรวมให้ทันทีในตะกร้า สั่งซื้อครั้งเดียวจบ</span></p>
+
+    <div id="packageArea"><!-- JS render --></div>
+
+    <div class="shop-footnote">
+      <img class="nxp-ico" src="assets/nxptoken.gif" alt="">
+      <p>เหรียญม่วง <b>+NXPTOKEN</b> ข้างราคา คือเหรียญสะสมของร้าน: <b>ทุก 100 Robux = 1 NXPTOKEN</b> คิดจากยอด Robux รวมท้ายบิล (เช่น 500R = +5) — สะสมเฉพาะออเดอร์ที่เติมผ่าน Discord เท่านั้นตอนนี้ และครบ <b>500 NXPTOKEN</b> รับยศ VIP ใน Discord</p>
+    </div>
+  </section>
+
+  <!-- NXPTOKEN -->
+  <section class="section" id="nxptoken">
+    <div class="section-head">
+      
+      <div>
+        <h2><span class="emj">🪙</span> NXPTOKEN <span>เหรียญสะสมของร้าน</span></h2>
+        <p>ทุกการเติม Robux ผ่าน Discord สะสม NXPTOKEN ได้ทุกออเดอร์ สะสมครบรับยศ VIP ใน Discord</p>
+      </div>
+      
+    </div>
+    <div class="token-grid">
+      <article class="token-card">
+        <img class="nxp-ico" src="assets/nxptoken.gif" alt="">
+        <h3>ทุก 100 Robux = 1 NXPTOKEN</h3>
+        <p>คิดจากยอด Robux รวมท้ายบิล เช่น เติม 500R ได้รับ +5 NXPTOKEN, เติม 1,000R ได้รับ +10 NXPTOKEN</p>
+      </article>
+      <article class="token-card gold">
+        <span class="emj">👑</span>
+        <h3>ครบ 500 NXPTOKEN รับยศ VIP</h3>
+        <p>สะสมครบ 500 NXPTOKEN เมื่อไหร่ แอดมินจะมอบยศ VIP ให้ในเซิร์ฟเวอร์ Discord ของร้าน</p>
+      </article>
+      <article class="token-card">
+        <svg class=""><use href="#i-app-discord"/></svg>
+        <h3>สะสมเฉพาะผ่าน Discord เท่านั้น</h3>
+        <p>ตอนนี้ระบบจะบันทึก NXPTOKEN เฉพาะออเดอร์ที่สั่งและเติมผ่าน Discord — ช่องทางอื่นยังไม่ร่วมรายการ</p>
+        <a class="btn btn-sm token-discord-btn" href="https://discord.gg/nexplaygamestore99" target="_blank" rel="noopener"><svg class="ic"><use href="#i-app-discord"/></svg> เข้า Discord เพื่อสะสม NXPTOKEN</a>
+      </article>
+    </div>
+    <p class="token-note-line"><img class="ic nxp-ico" src="assets/nxptoken.gif" alt=""><span>นับเฉพาะการเติม Robux เท่านั้น (ออเดอร์ Toy Code ไม่ได้รับ NXPTOKEN) — จำนวนจริงยืนยันกับแอดมินใน Discord อีกครั้ง</span></p>
+  </section>
+
+  <!-- Toy Code -->
+  <section class="section" id="toycode">
+    <div class="section-head">
+      
+      <div>
+        <h2><span class="emj">🧸</span> Toy Code <span>ไอเทมมีเอฟเฟค</span></h2>
+        <p>สินค้า Toy Code จากแคตตาล็อก NEXPLAY GAMESTORE กดเลือกซื้อ หรือรวมเข้าตะกร้าพร้อมแพ็ก Robux ในออเดอร์เดียวได้เลย</p>
+      </div>
+      
+    </div>
+    <div class="toy-badges">
+      <span><span class="emj">⚠️</span> สินค้ามีจำนวนจำกัด!</span>
+      <span><span class="emj">🎟️</span> 1 CODE สามารถเติมได้ 1 ครั้ง</span>
+      <span><span class="emj">🎮</span> ไอเทมเด็ด เติมปุ๊บ สนุกยิ่งขึ้น</span>
+    </div>
+    <div class="toy-layout">
+      <button class="toy-poster-btn" data-open-toy-poster type="button" aria-label="ดูภาพแคตตาล็อก Toy Code แบบเต็ม">
+        <img src="assets/toy-poster.jpg" alt="ภาพแคตตาล็อก Toy Code ของร้าน NEXPLAY GAMESTORE แสดงไอเทม 6 ชิ้นพร้อมราคา">
+        <span>ดูภาพแคตตาล็อก Toy Code แบบเต็ม</span>
+      </button>
+      <div class="toy-grid" id="toyGrid"><!-- JS render --></div>
+    </div>
+    <p class="combine-hint" style="margin-top:18px"><span class="emj">🛒</span><span><b>รวมกับ Robux ได้:</b> กดปุ่ม <b>+ รวมตะกร้า</b> ที่ไอเทม Toy Code แล้วสั่งพร้อมแพ็ก Robux ในครั้งเดียว เว็บคิดเงินรวมให้ทันที</span></p>
+  </section>
+
+  <!-- How -->
+  <section class="section how-section" id="how">
+    <div class="section-head center"><h2><span class="emj">📋</span> เติมง่ายใน <span>4 ขั้นตอน</span></h2></div>
+    <div class="steps">
+      <article class="step"><span class="step-num">1</span><span class="step-emj">🛍️</span><h3>เลือกแพ็กเกจ</h3><p>เลือกร้าน Robux ธรรมดา หรือ Plus เลือกแพ็กที่ต้องการ หรือกด + รวมแพ็คเพื่อรวมหลายแพ็กไว้ในตะกร้าเดียว</p></article>
+      <article class="step"><span class="step-num">2</span><span class="step-emj">💬</span><h3>กดแชทสั่งซื้อ</h3><p>Popup จะให้เลือก Facebook / LINE / Discord / Instagram ข้อความออเดอร์ถูกคัดลอกไปให้พร้อม</p></article>
+      <article class="step"><span class="step-num">3</span><span class="step-emj">💳</span><h3>ยืนยันกับแอดมิน</h3><p>แจ้งชื่อผู้ใช้ Roblox และชำระเงินตามช่องทางที่แอดมินแจ้งในแชท</p></article>
+      <article class="step"><span class="step-num">4</span><span class="step-emj">🎉</span><h3>รอรับ Robux</h3><p>แอดมินดำเนินการเติมให้ เสร็จแล้วเช็กยอดในเกมได้เลย</p></article>
+    </div>
+      </section>
+
+  <!-- FAQ + Contact -->
+  <section class="section two-col" id="faq">
+    <div class="panel">
+      <h2 class="panel-title"><span class="emj">❓</span> คำถามที่พบบ่อย</h2>
+      <div class="faq-item"><button class="faq-q" type="button">เติมแบบไอดี / รหัส ต้องทำอย่างไร?<span class="faq-arrow"></span></button><div class="faq-a"><p>กดเลือกแพ็กเกจแล้วทักแชทเพจ แอดมินจะส่งขั้นตอนให้ทีละขั้น กรุณาทำตามคำแนะนำของแอดมินเท่านั้น และอย่าส่งรหัสผ่านให้บุคคลอื่นนอกร้าน</p></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Robux Plus กับ Robux ธรรมดา ต่างกันอย่างไร?<span class="faq-arrow"></span></button><div class="faq-a"><p>Robux ธรรมดา เติมด้วยไอดี / รหัส ตามแพ็กเกจด้านบน ส่วน Robux Plus เป็นแบบใช้ซื้อไอเทม (ซื้อที่หน้าร้านตามที่ระบุในแชท) — หากไม่แน่ใจ เลือกแบบธรรมดาหรือถามแอดมินก่อนสั่งได้เลย</p></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">ใช้เวลานานแค่ไหน?<span class="faq-arrow"></span></button><div class="faq-a"><p>ปกติดำเนินการได้รวดเร็วในช่วงเวลาเปิดร้าน (10.00–00.00 น.) ขึ้นอยู่กับคิวและขั้นตอนยืนยันในแชท แอดมินจะแจ้งสถานะให้ทราบระหว่างดำเนินการ</p></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">กดสั่งซื้อแล้วข้อความไม่ขึ้น ทำอย่างไร?<span class="faq-arrow"></span></button><div class="faq-a"><p>ใน Popup สั่งซื้อจะมีปุ่ม “คัดลอกออเดอร์” ให้กดก่อนเปิดแชท แล้ววางข้อความในช่องแชทของเพจได้ทันที</p></div></div>
+      <div class="faq-item"><button class="faq-q" type="button">NXPTOKEN คืออะไร สะสมอย่างไร?<span class="faq-arrow"></span></button><div class="faq-a"><p>ทุก 100 Robux ที่เติมได้รับ 1 NXPTOKEN คิดจากยอด Robux รวมท้ายบิล (เช่น เติม 1,000R = +10 NXPTOKEN) สะสมครบ 500 NXPTOKEN รับยศ VIP ใน Discord — ตอนนี้ระบบบันทึกเฉพาะการเติมผ่าน Discord เท่านั้น</p></div></div>
+    </div>
+
+    <div class="panel contact-panel" id="contact">
+      <h2 class="panel-title"><span class="emj">💬</span> ช่องทางแชทของร้าน</h2>
+      <p class="muted">ลูกค้าใหม่แนะนำให้ทัก <b style="color:#6ee7a0">LINE @056yonzb</b> ตอบไวมาก — หรือเลือกช่องทางที่สะดวกด้านล่างได้เลย</p>
+      <p class="shop-status" id="shopStatus"><span class="status-dot"></span><span id="shopStatusText">เปิดทุกวัน 10.00–00.00 น.</span></p>
+      <div class="contact-grid" id="contactGrid"><!-- JS render --></div>
+      <div class="line-qr-card">
+        <button class="line-full-btn" data-open-poster type="button" aria-label="ดูภาพช่องทางติดต่อของร้านแบบเต็ม">
+          <img src="assets/contact-poster.jpg" alt="ภาพช่องทางติดต่อร้าน NEXPLAY GAMESTORE แบบเต็ม มี QR แอดไลน์ @056yonzb, Facebook, Instagram และ Discord">
+          <span>กดที่ภาพเพื่อดูแบบเต็มและสแกน QR แอดไลน์</span>
+        </button>
+        <div class="line-qr-info">
+          <b>แอดไลน์ @056yonzb</b>
+          <p>สแกน QR ในภาพเพื่อแอดไลน์ร้าน สั่งเติมได้ทันที — ลูกค้าใหม่แนะนำทักไลน์ ตอบไวมาก</p>
+          <a class="btn btn-sm line-add-btn" href="https://line.me/R/ti/p/@056yonzb" target="_blank" rel="noopener"><svg class="ic"><use href="#i-app-line"/></svg> แอดไลน์เลย</a>
+        </div>
+      </div>
+      <div class="mini-banner"><img src="assets/banner.png" alt=""><p><b>เปิดเวลา 10.00–00.00 น. ทุกวัน</b><small>พิมพ์ “สนใจเติม Robux” + จำนวนที่ต้องการ แอดมินตอบไว</small></p><span class="emj">⏰</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand"><img class="footer-logo" src="assets/logo.png" alt="โลโก้ NEKOJOM NEXPLAY"></div>
+  <p>ร้านเติม Robux สไตล์อนิเมะ • Robux ธรรมดา (ไอดี / รหัส) และ Robux Plus • เปิดทุกวัน 10.00–00.00 น.</p>
+  <small class="footer-small">© 2026 NEMOxNexplay — เปลี่ยนลิงก์แชทและราคาได้ตามคู่มือใน README</small>
+  <div><button class="owner-link" id="ownerBtn" type="button">🔐 สำหรับเจ้าของร้าน</button></div>
+</footer>
+
+<!-- ===== Cart bar: แถบตะกร้ารวมแพ็ค (คิดเงินรวมทันที) ===== -->
+<button class="cart-bar" id="cartBar" type="button" aria-label="เปิดตะกร้ารวมแพ็ค">
+  <svg class="cart-bar-coin"><use href="#i-coin"/></svg>
+  <span class="cart-bar-main"><b id="cartBarText">รวม 0 R</b><small id="cartBarSub"></small></span>
+  <span class="cart-bar-price" id="cartBarPrice">0 บาท</span>
+  <span class="cart-bar-count" id="cartBarCount">0</span>
+  <span class="cart-bar-go">ดูตะกร้า →</span>
+</button>
+
+
+<!-- ===== Popup: วิธีเติม ===== -->
+<div class="modal-overlay" id="howOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" data-close="howOverlay" type="button" aria-label="ปิด">×</button>
+    <h3 class="modal-title"><span class="emj">📋</span> วิธีเติม Robux กับร้าน</h3>
+    <ol class="how-list">
+      <li><span class="emj">🛍️</span> <b>เลือกแพ็กเกจ</b> ที่หน้าร้าน (ธรรมดา หรือ Plus) แล้วกดปุ่มสั่งซื้อ</li>
+      <li><span class="emj">✏️</span> <b>กรอกชื่อผู้ใช้ Roblox</b> ใน Popup และเลือกช่องแชทที่ต้องการ</li>
+      <li><span class="emj">📋</span> <b>วางข้อความออเดอร์</b> ที่ระบบคัดลอกให้ แล้วส่งในแชทเพจ</li>
+      <li><span class="emj">💳</span> <b>ชำระเงิน + ยืนยัน</b> ตามที่แอดมินแจ้ง แล้วรอรับ Robux ได้เลย</li>
+    </ol>
+    <div class="modal-actions"><a href="#shop" class="btn btn-primary" data-close="howOverlay">ไปเลือกแพ็กเกจ</a></div>
+  </div>
+</div>
+
+
+<!-- ===== Popup: ภาพช่องทางติดต่อร้าน (QR แอดไลน์) ===== -->
+<div class="modal-overlay" id="posterOverlay" role="dialog" aria-modal="true" aria-label="ภาพช่องทางติดต่อร้าน NEXPLAY GAMESTORE">
+  <div class="modal poster-modal">
+    <button class="modal-close" data-close="posterOverlay" type="button" aria-label="ปิด">×</button>
+    <img src="assets/contact-poster.jpg" alt="ภาพช่องทางติดต่อร้าน NEXPLAY GAMESTORE มี QR แอดไลน์ @056yonzb, Facebook NEXPLAY GAMESTORE, Instagram @nexplay_gamestore และ Discord">
+    <p>แอดไลน์ร้าน <b>@056yonzb</b> — ลูกค้าใหม่แนะนำช่องทางนี้ ตอบไวมาก<br>เปิดทุกวัน 10.00–00.00 น.</p>
+    <a class="btn btn-primary" href="https://line.me/R/ti/p/@056yonzb" target="_blank" rel="noopener"><svg class="ic"><use href="#i-app-line"></use></svg> แอดไลน์ร้าน @056yonzb</a>
+  </div>
+</div>
+
+<!-- ===== Popup: สั่งซื้อ (หัวใจของระบบแชทเพจ) ===== -->
+<div class="modal-overlay" id="orderOverlay" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+  <div class="modal order-modal">
+    <button class="modal-close" data-close="orderOverlay" type="button" aria-label="ปิด">×</button>
+    <div class="order-head">
+      <span class="emj oh-main" id="orderHeadEmj">💎</span>
+      <div><h3 id="orderTitle">สั่งซื้อ Robux</h3><p id="orderPackLabel">—</p></div>
+      <span class="emj oh-side">⚡</span>
+    </div>
+    <label class="field-label">ชื่อผู้ใช้ Roblox ของคุณ (สำหรับให้แอดมินเช็กออเดอร์)
+      <input id="robloxUser" type="text" placeholder="เช่น PlayerName123" autocomplete="off">
+    </label>
+    <div class="qty-row">
+      <span>จำนวนแพ็ก</span>
+      <div class="qty-control">
+        <button id="qtyMinus" type="button" aria-label="ลดจำนวน">−</button>
+        <input id="qtyInput" type="number" min="1" max="99" value="1">
+        <button id="qtyPlus" type="button" aria-label="เพิ่มจำนวน">+</button>
+      </div>
+    </div>
+    <div class="order-summary">
+      <div><small id="sumFirstLabel">Robux ที่จะได้รับ</small><b id="sumRobux">0 R</b></div>
+      <div><small>NXPTOKEN ที่จะได้รับ*</small><b id="sumBonus">+0</b></div>
+      <div class="total"><small>ยอดชำระรวม</small><b id="sumPrice">0 บาท</b></div>
+    </div>
+    <p class="token-note">* NXPTOKEN สะสมเฉพาะออเดอร์ที่สั่งและเติมผ่าน Discord เท่านั้นตอนนี้ • ครบ 500 NXPTOKEN รับยศ VIP ใน Discord</p>
+    <p class="order-warning"><span class="emj">🔒</span> เพื่อความปลอดภัย: อย่าส่งรหัสผ่านให้ใครนอกจากขั้นตอนที่แอดมินของร้านแนะนำในแชทเพจทางการเท่านั้น</p>
+    <h4 class="choose-channel">เลือกช่องแชทเพื่อสั่งซื้อ</h4>
+    <div class="channel-grid" id="channelGrid"><!-- JS render --></div>
+    <button class="btn btn-ghost btn-block" id="copyOrderBtn" type="button"><span class="emj">📋</span> คัดลอกข้อความออเดอร์ (วางในแชทเอง)</button>
+    <button class="btn btn-ghost btn-block order-add-cart" id="orderAddToCartBtn" type="button"><span class="emj">🛒</span> เพิ่มชุดนี้ลงตะกร้ารวมแพ็ค</button>
+    <small class="modal-foot-note">กดช่องแชทแล้วจะเด้งไปหน้าแชททันที — ข้อความออเดอร์ถูกคัดลอกไว้ให้แล้ว นำไปวางในแชทได้เลย</small>
+  </div>
+</div>
+
+<!-- ===== Popup: ตะกร้ารวมแพ็ค ===== -->
+<div class="modal-overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="modal cart-modal">
+    <button class="modal-close" data-close="cartOverlay" type="button" aria-label="ปิด">×</button>
+    <div class="order-head">
+      <span class="emj oh-main">🛒</span>
+      <div><h3 id="cartTitle">ตะกร้ารวมแพ็ค</h3><p>เว็บรวมยอดให้แล้ว คิดเงินรวมให้ทันทีด้านล่าง</p></div>
+      <span class="emj oh-side">🧺</span>
+    </div>
+    <div id="cartEmpty" style="text-align:center;padding:8px 0 4px">
+      <span class="emj" style="font-size:64px;line-height:1;display:block">🛒</span>
+      <h4 style="margin:8px 0 4px;font-size:19px">ตะกร้ายังว่างอยู่</h4>
+      <p style="color:var(--muted);line-height:1.6">ไปที่หน้าร้านแล้วกดปุ่ม <b style="color:var(--gold)">+ รวมแพ็ค</b><br>เว็บจะรวมหลายแพ็คและคิดเงินรวมให้ที่นี่ทันที</p>
+      <a href="#shop" class="btn btn-primary" data-close="cartOverlay" style="margin-top:14px"><svg class="ic"><use href="#i-coin"/></svg> ไปเลือกแพ็กเกจ</a>
+    </div>
+    <div id="cartBody">
+      <div id="cartLines"></div>
+      <div class="order-summary" style="margin-top:14px">
+        <div><small id="cartRobuxLabel">Robux รวมทั้งหมด</small><b id="cartTotalRobux">0 R</b></div>
+        <div><small>NXPTOKEN ที่จะได้รับ*</small><b id="cartTotalBonus">+0</b></div>
+        <div class="total"><small>ยอดชำระรวม</small><b id="cartTotalPrice">0 บาท</b></div>
+      </div>
+      <p class="token-note">* NXPTOKEN คิดจากยอด Robux รวม (ทุก 100R = 1) และสะสมเฉพาะออเดอร์ที่เติมผ่าน Discord เท่านั้นตอนนี้</p>
+      <p class="cart-breakdown" id="cartBreakdown"></p>
+      <label class="field-label">ชื่อผู้ใช้ Roblox ของคุณ
+        <input id="cartUser" type="text" placeholder="เช่น PlayerName123" autocomplete="off">
+      </label>
+      <h4 class="choose-channel">เลือกช่องแชทเพื่อสั่งซื้อแพ็กที่รวมไว้ทั้งหมด</h4>
+      <div class="channel-grid" id="cartChannelGrid"></div>
+      <button class="btn btn-ghost btn-block" id="cartCopyBtn" type="button"><span class="emj">📋</span> คัดลอกข้อความออเดอร์รวมแพ็ค</button>
+      <button class="btn btn-outline btn-block cart-more-btn" data-close="cartOverlay" type="button">+ เพิ่มแพ็คจากหน้าร้านต่อ</button>
+      <button class="btn btn-ghost btn-block cart-clear-btn" id="cartClearBtn" type="button">ล้างตะกร้า</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Popup: โปสเตอร์แคตตาล็อก Toy Code ===== -->
+<div class="modal-overlay" id="toyPosterOverlay" role="dialog" aria-modal="true" aria-label="ภาพแคตตาล็อก Toy Code">
+  <div class="modal poster-modal">
+    <button class="modal-close" data-close="toyPosterOverlay" type="button" aria-label="ปิด">×</button>
+    <img src="assets/toy-poster.jpg" alt="แคตตาล็อก Toy Code NEXPLAY GAMESTORE ไอเทมมีเอฟเฟค ราคา 200 ถึง 2,000 บาท สินค้ามีจำนวนจำกัด 1 CODE เติมได้ 1 ครั้ง">
+    <p><b style="color:#f9a8d4">Toy Code</b> ไอเทมมีเอฟเฟค สินค้ามีจำนวนจำกัด<br>1 CODE สามารถเติมได้ 1 ครั้ง</p>
+    <a class="btn btn-primary" href="#toycode" data-close="toyPosterOverlay"><span class="emj">⭐</span> เลือกไอเทม Toy Code</a>
+  </div>
+</div>
+
+<!-- ===== เครื่องเล่นเพลงร้าน (เล่นเองด้วย Web Audio + อัปโหลดไฟล์ของร้านได้) ===== -->
+<div class="player" id="musicPlayer">
+  <div class="disc" id="disc"><img class="disc-cover" id="discCover" src="assets/music-bg.jpg" alt="ปกเพลงที่กำลังเล่น"><span class="disc-hole"></span></div>
+  <div class="player-info">
+    <div class="player-title-row">
+      <strong id="trackTitle">Neon Paw Phonk</strong>
+      <span class="eq" id="eqBars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <small id="trackSub">NEMOxNexplay Ost. • เพลงร้านเล่นอัตโนมัติ</small>
+    <div class="player-controls">
+      <button class="p-btn" id="playBtn" type="button" aria-label="เล่น / หยุดเพลง"><svg><use href="#i-play" id="playIconUse"/></svg></button>
+      <button class="p-btn" id="nextBtn" type="button" aria-label="เพลงถัดไป"><svg><use href="#i-next"/></svg></button>
+      <button class="p-btn" id="plToggle" type="button" aria-label="ดูรายการเพลง"><svg><use href="#i-list"/></svg></button>
+      <input type="range" id="volumeRange" min="0" max="100" value="45" aria-label="ระดับเสียง">
+    </div>
+  </div>
+  <button class="player-auto" id="autoPlayHint" type="button"><span class="emj">🎵</span> แตะเพื่อเปิดเพลงอัตโนมัติ</button>
+  <div class="playlist" id="playlist">
+    <div class="pl-head">
+      <span class="pl-title">🎵 รายการเพลง</span>
+      <button class="pl-close" id="plClose" type="button" aria-label="ปิดรายการเพลง">×</button>
+    </div>
+    <div class="pl-list">
+      <div id="plTracks"></div>
+    </div>
+    <p class="pl-foot">แตะเพลงเพื่อเล่นทันที • เพลงของร้านสร้างเสียงเองในเว็บ ไม่ต้องโหลดไฟล์</p>
+  </div>
+</div>
+<audio id="customAudio" loop preload="none"></audio>
+
+<!-- ===== Popup: เจ้าของร้าน (ล็อกอิน + อัปโหลดเพลงให้ทุกคนฟังเรียลไทม์) ===== -->
+<div class="modal-overlay" id="ownerOverlay" role="dialog" aria-modal="true">
+  <div class="modal owner-modal">
+    <button class="modal-close" data-close="ownerOverlay" type="button" aria-label="ปิด">×</button>
+    <h3 class="modal-title"><span class="emj">🔐</span> เจ้าของร้าน</h3>
+    <div id="ownerLogin">
+      <p class="muted" style="line-height:1.6;margin-bottom:12px">ใส่รหัสผ่านเจ้าของร้านเพื่อเพิ่มเพลงให้ลูกค้าทุกคนฟังได้ — คนทั่วไปจะเพิ่มเพลงเองไม่ได้</p>
+      <label class="field-label">รหัสผ่านเจ้าของร้าน
+        <input id="ownerPass" type="password" placeholder="รหัสผ่าน" autocomplete="current-password">
+      </label>
+      <p id="ownerErr" style="display:none;color:#f87171;font-weight:700;margin-top:8px">รหัสผ่านไม่ถูกต้อง ลองอีกครั้งนะ</p>
+      <div class="modal-actions"><button class="btn btn-primary" id="ownerLoginBtn" type="button">เข้าสู่ระบบเจ้าของร้าน</button></div>
+    </div>
+    <div id="ownerPanel" style="display:none">
+      <p class="muted" style="line-height:1.6;margin-bottom:12px">อัปโหลดเพลงแล้ว <b style="color:var(--gold)">ลูกค้าทุกคนจะเห็นในรายการเพลงและฟังได้ทันทีแบบเรียลไทม์</b> ไม่ต้องรีเฟรชหน้า</p>
+      <label class="field-label">ชื่อเพลง (เว้นว่าง = ใช้ชื่อไฟล์)
+        <input id="upTitle" type="text" placeholder="เช่น เพลงโปรโมชันร้าน">
+      </label>
+      <label class="field-label">ไฟล์เพลง (MP3 / OGG / M4A / WAV / FLAC สูงสุด 30MB)
+        <input id="upFile" type="file" accept="audio/*">
+      </label>
+      <label class="field-label">ภาพปกเพลง (ไม่ใส่ = ใช้ปกที่ฝังในไฟล์ หรือปกของร้าน)
+        <input id="upCover" type="file" accept="image/*">
+      </label>
+      <p id="upErr" style="display:none;color:#f87171;font-weight:700;margin-top:8px"></p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="upBtn" type="button">⬆️ อัปโหลดเพลง</button>
+        <button class="btn btn-ghost" id="ownerLogoutBtn" type="button">ออกจากระบบ</button>
+      </div>
+      <h4 class="choose-channel" style="margin-top:20px">เพลงที่อัปโหลดแล้ว (<span id="ownerCount">0</span>)</h4>
+      <div id="ownerTrackList" class="owner-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status"><span class="emj">🔔</span><span id="toastText">คัดลอกแล้ว</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
